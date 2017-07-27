@@ -11,6 +11,6 @@
 * category
 ## Relationships
 * Association
-* secondaryId
-* synonyms
-* externalIds
+* SecondaryIds
+* Synonyms
+* ExternalIds
