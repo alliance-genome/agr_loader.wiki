@@ -10,7 +10,7 @@
 * geneLiteratureUrl
 * category
 ## Relationships (_target node class_)
-* ASSOC (Association)
-* ALSO_KNOWN_AS (SecondaryIds)
-* ALSO_KNOWN_AS (Synonyms)
-* ALSO_KNOWN_AS (ExternalIds)
+* ASSOC (_Association_)
+* ALSO_KNOWN_AS (_SecondaryIds_)
+* ALSO_KNOWN_AS (_Synonyms_)
+* ALSO_KNOWN_AS (_ExternalIds_)
