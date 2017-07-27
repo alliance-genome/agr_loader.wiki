@@ -1,1 +1,1 @@
-* Gene
+* [Gene](https://github.com/alliance-genome/agr_loader/wiki/Gene-Node)
