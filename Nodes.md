@@ -1,2 +1,5 @@
 * [Gene](https://github.com/alliance-genome/agr_loader/wiki/Gene-Node)
 * [Entity](https://github.com/alliance-genome/agr_loader/wiki/Entity-Node)
+* [SecondaryIds](https://github.com/alliance-genome/agr_loader/wiki/SecondaryIds-Node)
+* [Synonyms](https://github.com/alliance-genome/agr_loader/wiki/Synonyms-Node)
+* [ExternalIds](https://github.com/alliance-genome/agr_loader/wiki/ExternalIds-Node)
