@@ -1,7 +1,7 @@
 # AGR Neo4j Schema
 ## Formatting
-* Node class names follow camel case with capital first letter (_e.g._ SecondaryIds).
-* Field names follow regular camel case (_e.g._ geneSynopsisUrl).
+* Node class names follow camel case with uppercase first letter (_e.g._ SecondaryIds).
+* Field names follow camel case with lowercase first letter (_e.g._ geneSynopsisUrl).
 * Relationship names use all capital letters (_e.g._ ASSOC).
 
 ## Objects
