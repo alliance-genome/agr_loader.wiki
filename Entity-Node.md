@@ -5,3 +5,5 @@
 * release
 ## Incoming Relationships (_originating node class_)
 * CREATED_BY (Association)
+## Outgoing Relationships (_target node class_)
+## Bidirectional Relationships (_orig/target node class_)
