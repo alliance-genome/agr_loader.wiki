@@ -9,8 +9,8 @@
 * species
 * geneLiteratureUrl
 * category
-## Relationships
-* Association
-* SecondaryIds
-* Synonyms
-* ExternalIds
+## Relationships (_target node class_)
+* ASSOC (Association)
+* ALSO_KNOWN_AS (SecondaryIds)
+* ALSO_KNOWN_AS (Synonyms)
+* ALSO_KNOWN_AS (ExternalIds)
