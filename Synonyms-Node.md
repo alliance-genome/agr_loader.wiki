@@ -1,4 +1,6 @@
 # Synonyms
+## Description
+TODO
 ## Fields
 * synonyms (required): [synonyms from BGI](https://github.com/alliance-genome/agr_schemas/blob/66f5dde1174b28b7ac61cb38fd2926c95c9171e0/basicGeneInformation.json#L44-L48).
 ## Incoming Relationships (_originating node class_)
