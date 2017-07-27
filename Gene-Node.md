@@ -1,6 +1,6 @@
 # Gene
 ## Fields
-* primaryKey (required)
+* primaryKey (required): primaryId from BGI.
 * symbol
 * taxonId
 * name
