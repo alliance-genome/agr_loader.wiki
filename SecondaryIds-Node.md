@@ -1,4 +1,6 @@
 # SecondaryIds
+## Description
+TODO
 ## Fields
 * secondaryIds (required): [secondaryIds from BGI](https://github.com/alliance-genome/agr_schemas/blob/66f5dde1174b28b7ac61cb38fd2926c95c9171e0/basicGeneInformation.json#L67-L74).
 ## Incoming Relationships (_originating node class_)
