@@ -1,4 +1,4 @@
-# Neo4j Schema
+# AGR Neo4j Schema
 * Nodes
 * Relationships
 * Constraints
