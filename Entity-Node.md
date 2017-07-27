@@ -3,5 +3,5 @@
 * primaryKey (required): dataProvider from BGI.
 * dateProduced
 * release
-## Incoming Relationships (_origin node class_)
-* (_Association_) CREATED_BY 
+## Incoming Relationships (_originating node class_)
+* CREATED_BY (Association)
