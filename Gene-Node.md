@@ -1,6 +1,6 @@
 # Gene
 ## Fields
-* primaryKey (required): [primaryId from BGI](https://github.com/alliance-genome/agr_schemas/blob/66f5dde1174b28b7ac61cb38fd2926c95c9171e0/basicGeneInformation.json).
+* primaryKey (required): [primaryId from BGI](https://github.com/alliance-genome/agr_schemas/blob/66f5dde1174b28b7ac61cb38fd2926c95c9171e0/basicGeneInformation.json#L10-L13).
 * symbol
 * taxonId
 * name
