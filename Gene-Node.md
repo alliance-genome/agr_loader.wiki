@@ -13,7 +13,7 @@
 ## Outgoing Relationships (_target node class_)
 * ASSOC (_Association_)
 * ALSO_KNOWN_AS ([_SecondaryIds_](https://github.com/alliance-genome/agr_loader/wiki/SecondaryIds-Node))
-* ALSO_KNOWN_AS (_Synonyms_)
+* ALSO_KNOWN_AS ([_Synonyms_](https://github.com/alliance-genome/agr_loader/wiki/Synonyms-Node))
 * ALSO_KNOWN_AS (_ExternalIds_)
 * ANNOT_TO (_SoTermId_)
 * ANNOT_TO (_GoTermId_)
