@@ -9,6 +9,7 @@
 * species
 * geneLiteratureUrl
 * category
+## Incoming Relationships (_originating node class_)
 ## Outgoing Relationships (_target node class_)
 * ASSOC (_Association_)
 * ALSO_KNOWN_AS (_SecondaryIds_)
@@ -16,4 +17,3 @@
 * ALSO_KNOWN_AS (_ExternalIds_)
 * ANNOT_TO (_SoTermId_)
 * ANNOT_TO (_GoTermId_)
-## Incoming Relationships (_originating node class_)
