@@ -1,1 +1,1 @@
-* Gene -> Association
+* Gene > Association
