@@ -17,3 +17,4 @@
 * ALSO_KNOWN_AS (_ExternalIds_)
 * ANNOT_TO (_SoTermId_)
 * ANNOT_TO (_GoTermId_)
+## Bidirectional Relationships (_orig/target node class_)
