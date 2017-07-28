@@ -3,3 +3,4 @@
 * [SecondaryIds](https://github.com/alliance-genome/agr_loader/wiki/SecondaryIds-Node)
 * [Synonyms](https://github.com/alliance-genome/agr_loader/wiki/Synonyms-Node)
 * [ExternalIds](https://github.com/alliance-genome/agr_loader/wiki/ExternalIds-Node)
+* [GOTerm](https://github.com/alliance-genome/agr_loader/wiki/GOTerm-Node)
