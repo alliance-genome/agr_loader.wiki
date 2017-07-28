@@ -1,6 +1,3 @@
-# Gene
-* Gene > Association
-* Gene > SoTermId
-* Gene > SecondaryIds
-* Gene > Synonyms
-* Gene > ExternalIds
+* ASSOC
+* ALSO_KNOWN_AS
+* ANNOT_TO
