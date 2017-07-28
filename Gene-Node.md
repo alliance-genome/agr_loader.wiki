@@ -17,6 +17,6 @@ TODO
 * ALSO_KNOWN_AS ([_SecondaryIds_](https://github.com/alliance-genome/agr_loader/wiki/SecondaryIds-Node))
 * ALSO_KNOWN_AS ([_Synonyms_](https://github.com/alliance-genome/agr_loader/wiki/Synonyms-Node))
 * ALSO_KNOWN_AS ([_ExternalIds_](https://github.com/alliance-genome/agr_loader/wiki/ExternalIds-Node))
-* ANNOT_TO (_SoTermId_)
-* ANNOT_TO (_GoTermId_)
+* ANNOT_TO (_SOTerm_)
+* ANNOT_TO (_GOTerm_)
 ## Bidirectional Relationships (_orig/target node class_)
