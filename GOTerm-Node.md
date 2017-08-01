@@ -1,6 +1,8 @@
 # GOTerm
 ## Description
 TODO
+## Additional Labels
+:Ontology
 ## Fields
 * primaryKey (required): GO identifier (_e.g._ GO:0000195)
 * description 
