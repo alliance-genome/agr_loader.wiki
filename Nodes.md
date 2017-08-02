@@ -1,9 +1,9 @@
 # Nodes (_Additional Labels_)
 * [Gene](https://github.com/alliance-genome/agr_loader/wiki/Gene-Node)
 * [Entity](https://github.com/alliance-genome/agr_loader/wiki/Entity-Node)
-* [ExternalIds](https://github.com/alliance-genome/agr_loader/wiki/ExternalIds-Node)
+* [ExternalIds](https://github.com/alliance-genome/agr_loader/wiki/ExternalIds-Node) (_Identifier_)
 * [GOTerm](https://github.com/alliance-genome/agr_loader/wiki/GOTerm-Node) (_Ontology_)
-* [SecondaryIds](https://github.com/alliance-genome/agr_loader/wiki/SecondaryIds-Node)
+* [SecondaryIds](https://github.com/alliance-genome/agr_loader/wiki/SecondaryIds-Node) (_Identifier_)
 * [SOTerm](https://github.com/alliance-genome/agr_loader/wiki/SOTerm-Node) (_Ontology_)
 * Species
-* [Synonyms](https://github.com/alliance-genome/agr_loader/wiki/Synonyms-Node)
+* [Synonyms](https://github.com/alliance-genome/agr_loader/wiki/Synonyms-Node) (_Identifier_)
