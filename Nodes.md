@@ -10,7 +10,13 @@
 * Allele
 * Transgene
 * Fish (for lack of a better word)
-* Evidence Code
+* Evidence
+* EvidenceCodeTerm
+* FishEnvironment
+* GeneEnvironment
+* AlleleEnvironment
+* Annotation
+* _Modifier_ (maybe Entity instead)
 * Experiment
 * Publication
 * Evidence
