@@ -5,6 +5,7 @@
 * [GOTerm](https://github.com/alliance-genome/agr_loader/wiki/GOTerm-Node) (_Ontology_)
 * [SecondaryIds](https://github.com/alliance-genome/agr_loader/wiki/SecondaryIds-Node) (_Identifier_)
 * [SOTerm](https://github.com/alliance-genome/agr_loader/wiki/SOTerm-Node) (_Ontology_)
+* [DOTerm](https://github.com/alliance-genome/agr_loader/wiki/SOTerm-Node) (_Ontology_)
 * Species
 * Publication
 * Evidence
