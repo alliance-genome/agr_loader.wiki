@@ -30,7 +30,8 @@ generic methods for parsing different kinds of files
 ### src/extractors 
 extractors for each data source, that pass their data in maps to the appropriate src/loaders/ loader.
 
-### src/loaders - just containers that initiate a transaction (via a Transaction object), and pass the data onto the src/loaders/transactions
+### src/loaders
+just containers that initiate a transaction (via a Transaction object), and pass the data onto the src/loaders/transactions
 
 ### src/loaders/transactions 
 each holds the neo4j query that loads the data directly from its python map.
