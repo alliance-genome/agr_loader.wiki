@@ -8,3 +8,8 @@
 * [Nodes](https://github.com/alliance-genome/agr_loader/wiki/Nodes)
 * Relationships
 * Constraints
+
+## Visualizing Schema
+* Build out a local copy of the neo4j database by using the README file for this repository, or loading an image from triggered builds of this repo on the development servers.  
+* From the neo4j browser:
+CALL db.schema() to see a visual representation of the "schema" -- it looks like nodes and edges, but is really a generic representation of the kinds of nodes and edges found in the database.  
