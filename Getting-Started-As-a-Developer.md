@@ -1,4 +1,4 @@
-### Language and 
+### Language
 This repository is written in python (3.0).  It accesses neo4j directly, using "load csv" and/or "unwind" as necessary.
 It is written to be able to run a "test" set of data, or the entire data load set, depending on the make command that is chosen. Please see the [README](https://github.com/alliance-genome/agr_loaderhttps://github.com/alliance-genome/agr_loader) in this repo for how to remove the db, build the entire data set or build a test set.  
 
